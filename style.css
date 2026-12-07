@@ -1,11 +1,31 @@
 .cabecalho{
-    background-color: rgb(68, 0, 68);
+    background-color: #867554;
     padding: 20px;
     color: white;
     text-align: center;
     font-size: 50px;
+    margin: 0;
+    box-sizing: border-box;
+    border-radius: 15px;
+}
+.text{
+    background-color: #a3916b;
+    box-sizing: border-box;
+    border: 20px;
+    margin: 20px;
+}
+h1{
+    margin: 0;
 }
 .rodape{
-    background-color: rgb(68, 0, 68);
+    background-color: #867554;
     text-align: center;
+    color: white;
+    font-size: 50px;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 15px;
+}
+body{
+    background-color: #c0b398;
 }

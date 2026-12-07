@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha segunda página</title>
+    <link rel="stylesheet" href="pagina2.css">
+</head>
+<body>
+
+    <section class="menu">
+        <h2>Escolha uma opção</h2>
+
+        <div class="itens">
+            <button class="carta" onclick="abrirCarta(this)">
+                <div class="carta-interna">
+                    <div class="frente">
+                        ?
+                        <p>Clique para abrir</p>
+                    </div>
+                    <div class="verso">
+                        <span>Vale Mordida 🐶</span>
+                    </div>
+                </div>
+            </button>
+
+            <button class="carta" onclick="abrirCarta(this)">
+                <div class="carta-interna">
+                    <div class="frente">
+                        ?
+                        <p>Clique para abrir</p>
+                    </div>
+                    <div class="verso">
+                        <span>Vale Abraço 🤗</span>
+                    </div>
+                </div>
+            </button>
+
+            <button class="carta" onclick="abrirCarta(this)">
+                <div class="carta-interna">
+                    <div class="frente">
+                        ?
+                        <p>Clique para abrir</p>
+                    </div>
+                    <div class="verso">
+                        <span>Vale Carinho 🥰❤️</span>
+                    </div>
+                </div>
+            </button>
+
+            <button class="carta" onclick="abrirCarta(this)">
+                <div class="carta-interna">
+                    <div class="frente">
+                        ?
+                        <p>Clique para abrir</p>
+                    </div>
+                    <div class="verso">
+                        <span>Vale Beijinho 💋</span>
+                    </div>
+                </div>
+            </button>
+        </div>
+
+        <div id="conteudo">
+            Clique em alguma carta!
+        </div>
+
+        <button id="opcaoExtra" onclick="mostrarRoleta()" hidden>
+            Abrir surpresa extra
+        </button>
+
+        <div id="roletaArea" hidden>
+            <h2>Roleta da surpresa</h2>
+
+            <div class="ponteiro"></div>
+
+            <div id="roleta">
+                <span>1</span>
+                <span>2</span>
+                <span>3</span>
+                <span>4</span>
+                <span>5</span>
+                <span>6</span>
+            </div>
+
+            <button id="girar" onclick="girarRoleta()">
+                Girar roleta
+            </button>
+
+            <div id="resultadoRoleta"></div>
+        </div>
+
+        <button class="back" onclick="window.location.href='index.html'">
+            Voltar
+        </button>
+    </section>
+
+    <script src="scrypt2.js"></script>
+</body>
+</html>

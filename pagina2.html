@@ -6,8 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Uma Surpresinha</title>
     <link rel="stylesheet" href="pagina2.css">
+    <link rel="stylesheet" href="musica.css">
 </head>
 <body>
+
+    <div id="confetes" aria-hidden="true"></div>
 
     <section class="menu">
         <h2>Escolha uma opção</h2>
@@ -91,14 +94,19 @@
             <div id="resultadoRoleta"></div>
         </div>
 
-
-        <button class="back" onclick="window.location.href='index.html'">
-            Voltar
-        </button>
+        <div class="botoes-navegacao">
+            <button class="back" onclick="window.location.href='index.html'">
+                Voltar
+            </button>
         
+            <button class="botaoContador" onclick="window.location.href='contador.html'">E Mais Uma Coisinha:</button>
+        </div>
     </section>
-        <button class="botaoContador" onclick="window.location.href='contador.html'">E Mais Uma Coisinha:</button>
 
+    <div class="spotify-player-oculto" aria-hidden="true">
+        <div id="spotify-player"></div>
+    </div>
+    <script src="musica.js"></script>
     <script src="scrypt2.js"></script>
 </body>
 </html>

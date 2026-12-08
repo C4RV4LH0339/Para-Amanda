@@ -26,6 +26,32 @@ function abrirCarta(carta) {
     }
 }
 
+function soltarConfetes() {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    const container = document.getElementById("confetes");
+    const cores = ["#580000", "#867554", "#fffdf4", "#c06b76", "#d9b44a"];
+
+    for (let i = 0; i < 80; i++) {
+        const confete = document.createElement("span");
+        confete.className = "confete";
+        confete.style.left = Math.random() * 100 + "%";
+        confete.style.backgroundColor = cores[
+            Math.floor(Math.random() * cores.length)
+        ];
+        confete.style.animationDuration = 3 + Math.random() * 2 + "s";
+        confete.style.animationDelay = Math.random() * 0.5 + "s";
+        confete.style.setProperty(
+            "--deslocamento-confete",
+            Math.random() * 200 - 100 + "px"
+        );
+        confete.addEventListener("animationend", () => confete.remove(), {
+            once: true
+        });
+        container.appendChild(confete);
+    }
+}
+
 window.addEventListener("DOMContentLoaded", function() {
     const itens = document.querySelector(".itens");
     const cartas = Array.from(itens.querySelectorAll(".carta"));
@@ -80,6 +106,7 @@ function girarRoleta() {
 
     setTimeout(() => {
         resultado.innerText = "Parabéns! " + premios[sorteado];
+        soltarConfetes();
 
         botao.disabled = true;
 

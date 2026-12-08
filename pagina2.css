@@ -258,7 +258,7 @@ h2 {
     display: none !important;
 }
 .botaoContador {
-    position: fixed;
+    position: flex;
     bottom: 20px;
     right: 20px;
     background-color: #867554;

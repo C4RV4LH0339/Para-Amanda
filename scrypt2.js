@@ -32,7 +32,7 @@ function soltarConfetes() {
     const container = document.getElementById("confetes");
     const cores = ["#580000", "#867554", "#fffdf4", "#c06b76", "#d9b44a"];
 
-    for (let i = 0; i < 80; i++) {
+    for (let i = 0; i < 300; i++) {
         const confete = document.createElement("span");
         confete.className = "confete";
         confete.style.left = Math.random() * 100 + "%";
